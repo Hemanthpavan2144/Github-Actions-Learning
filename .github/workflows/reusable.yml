@@ -1,0 +1,14 @@
+name: reusable
+on:
+  workflow_call:
+    secrets:
+      token:
+        required: true
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Token is $TOKEN"
+        env:
+          TOKEN: ${{ secrets.token }}
+          
