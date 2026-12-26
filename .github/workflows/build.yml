@@ -8,4 +8,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: echo "Building"
+      - run: echo "secret is $MY_PASSWORD"
+        env:
+          MY_PASSWORD: ${{ secrets.MY_PASSWORD }} 
         
