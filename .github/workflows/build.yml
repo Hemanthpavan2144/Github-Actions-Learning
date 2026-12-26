@@ -4,7 +4,7 @@ permissions:
   contents: read
 jobs:
   build:
-    runs-on: my-missing-runner
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - run: echo "Building"
